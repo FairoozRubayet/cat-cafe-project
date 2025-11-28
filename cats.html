@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cats - Purrfect Cat Cafe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                Purrfect Cafe
+            </a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cats.html" class="active">Our Cats</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="visit.html">Visit Us</a></li>
+                <li><a href="visit.html#booking" class="btn btn-small">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Meet Our Cats</h1>
+            <p>All our feline friends are looking for their forever homes</p>
+        </div>
+    </section>
+
+    <!-- Cat Filter -->
+    <section class="cat-filter">
+        <div class="container">
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All Cats</button>
+                <button class="filter-btn" data-filter="adult">Adults (1-7 years)</button>
+                <button class="filter-btn" data-filter="kitten">Kittens (<1 year)</button>
+                <button class="filter-btn" data-filter="senior">Seniors (8+ years)</button>
+                <button class="filter-btn" data-filter="playful">Playful</button>
+                <button class="filter-btn" data-filter="calm">Calm</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="cat-search" placeholder="Search cats by name...">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cats Grid -->
+    <section class="cats-listing">
+        <div class="container">
+            <div class="cats-grid" id="cats-container">
+                <!-- Cats will be loaded dynamically -->
+            </div>
+            <div class="load-more">
+                <button id="load-more-btn" class="btn">Load More Cats</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Process -->
+    <section class="adoption-process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Adoption Process</h2>
+                <p>How to give one of our cats their forever home</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Visit & Meet</h3>
+                    <p>Book a session to meet our cats and find your perfect match</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Application</h3>
+                    <p>Fill out our adoption application form</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Home Check</h3>
+                    <p>We'll schedule a quick virtual home visit</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Take Home</h3>
+                    <p>Finalize paperwork and bring your new friend home!</p>
+                </div>
+            </div>
+            <div class="adoption-info">
+                <div class="info-card">
+                    <h3>Adoption Fee: $75</h3>
+                    <p>Includes:</p>
+                    <ul>
+                        <li>Spay/neuter surgery</li>
+                        <li>Vaccinations up to date</li>
+                        <li>Microchipping</li>
+                        <li>Health check</li>
+                        <li>Starter kit with food and toys</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Purrfect Cat Cafe</h3>
+                    <p>A cozy space where coffee lovers and cat enthusiasts can relax and connect with adoptable feline friends.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cats.html">Our Cats</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="visit.html">Visit Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Catnip Street, Meowington</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@purrfectcafe.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for updates on new cats and events.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Purrfect Cat Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cat-filter.js"></script>
+</body>
+</html>
